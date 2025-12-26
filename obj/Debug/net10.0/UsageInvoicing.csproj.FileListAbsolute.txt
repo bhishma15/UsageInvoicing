@@ -1,0 +1,14 @@
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/bin/Debug/net10.0/UsageInvoicing
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/bin/Debug/net10.0/UsageInvoicing.deps.json
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/bin/Debug/net10.0/UsageInvoicing.runtimeconfig.json
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/bin/Debug/net10.0/UsageInvoicing.dll
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/bin/Debug/net10.0/UsageInvoicing.pdb
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/UsageInvoicing.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/UsageInvoicing.AssemblyInfoInputs.cache
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/UsageInvoicing.AssemblyInfo.cs
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/UsageInvoicing.csproj.CoreCompileInputs.cache
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/UsageInvoicing.dll
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/refint/UsageInvoicing.dll
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/UsageInvoicing.pdb
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/UsageInvoicing.genruntimeconfig.cache
+/Users/bhishma/Desktop/Bhishma/Projects/UsageInvoicing/obj/Debug/net10.0/ref/UsageInvoicing.dll
